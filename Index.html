@@ -1,0 +1,51 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Class of 2025 Interactive Yearbook</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div id="sidebar-menu" class="sidebar">
+            <a href="javascript:void(0)" class="closebtn">&times;</a>
+            <div id="menu-links">
+                <a href="#" data-page-index="0" class="menu-link current-page">Home (Cover)</a>
+                <a href="#" data-page-index="1" class="menu-link">Table of Contents</a>
+                <a href="#" data-page-index="2" class="menu-link">Students (Seniors)</a>
+                <a href="#" data-page-index="3" class="menu-link">Staff & Faculty</a>
+                <a href="#" data-page-index="4" class="menu-link">Journey Through School</a>
+                <a href="#" data-page-index="5" class="menu-link">Clubs & Orgs</a>
+                <a href="#" data-page-index="6" class="menu-link">Superlatives</a>
+                <a href="#" data-page-index="7" class="menu-link">Community & Culture</a>
+                <a href="#" data-page-index="8" class="menu-link">Yearbook Signatures</a>
+            </div>
+        </div>
+
+        <div id="timeline-modal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <h3 id="modal-title"></h3>
+                <p id="modal-date"></p>
+                <p id="modal-description"></p>
+            </div>
+        </div>
+
+        <div id="main-content">
+            <header>
+                <div id="menu-icon" class="menu-toggle">&#9776;</div>
+            </header>
+
+            <div id="page-content" class="page-container">
+                </div>
+
+            <div class="navigation-footer" id="nav-footer">
+                <button id="prev-btn" class="nav-arrow">&larr;</button>
+                <button id="next-btn" class="nav-arrow">&rarr;</button>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+    </html>
